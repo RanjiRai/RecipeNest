@@ -1,0 +1,53 @@
+{
+  "Files": [
+    {
+      "Id": "F:\\RecipeNest\\backend\\wwwroot\\uploads\\recipes\\1638b8db-d724-4863-93a1-8927d8bfd569.jpeg",
+      "PackagePath": "staticwebassets\\uploads\\recipes\\1638b8db-d724-4863-93a1-8927d8bfd569.jpeg"
+    },
+    {
+      "Id": "F:\\RecipeNest\\backend\\wwwroot\\uploads\\recipes\\312d351f-13ab-440c-a51d-52fbe23909b3.webp",
+      "PackagePath": "staticwebassets\\uploads\\recipes\\312d351f-13ab-440c-a51d-52fbe23909b3.webp"
+    },
+    {
+      "Id": "F:\\RecipeNest\\backend\\wwwroot\\uploads\\recipes\\563fe75e-e79f-4aec-a896-4d67b98b51ec.jpeg",
+      "PackagePath": "staticwebassets\\uploads\\recipes\\563fe75e-e79f-4aec-a896-4d67b98b51ec.jpeg"
+    },
+    {
+      "Id": "F:\\RecipeNest\\backend\\wwwroot\\uploads\\recipes\\5689caa0-128d-47f3-ad57-4a6918bbbce1.jpeg",
+      "PackagePath": "staticwebassets\\uploads\\recipes\\5689caa0-128d-47f3-ad57-4a6918bbbce1.jpeg"
+    },
+    {
+      "Id": "F:\\RecipeNest\\backend\\wwwroot\\uploads\\recipes\\7f59321e-078a-4b77-84cb-0d06ef0f6851.jpeg",
+      "PackagePath": "staticwebassets\\uploads\\recipes\\7f59321e-078a-4b77-84cb-0d06ef0f6851.jpeg"
+    },
+    {
+      "Id": "F:\\RecipeNest\\backend\\wwwroot\\uploads\\recipes\\a9da675d-5ca5-462a-8faa-aa3fb50de131.jpeg",
+      "PackagePath": "staticwebassets\\uploads\\recipes\\a9da675d-5ca5-462a-8faa-aa3fb50de131.jpeg"
+    },
+    {
+      "Id": "F:\\RecipeNest\\backend\\wwwroot\\uploads\\recipes\\ae52bf1c-c20c-433b-bf33-0db01d05dd5a.jpeg",
+      "PackagePath": "staticwebassets\\uploads\\recipes\\ae52bf1c-c20c-433b-bf33-0db01d05dd5a.jpeg"
+    },
+    {
+      "Id": "F:\\RecipeNest\\backend\\wwwroot\\uploads\\recipes\\b64e798f-5ebb-4b09-b7c9-b8c854e645b9.jpeg",
+      "PackagePath": "staticwebassets\\uploads\\recipes\\b64e798f-5ebb-4b09-b7c9-b8c854e645b9.jpeg"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.RecipeNestAPI.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.RecipeNestAPI.props",
+      "PackagePath": "build\\RecipeNestAPI.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.RecipeNestAPI.props",
+      "PackagePath": "buildMultiTargeting\\RecipeNestAPI.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.RecipeNestAPI.props",
+      "PackagePath": "buildTransitive\\RecipeNestAPI.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
